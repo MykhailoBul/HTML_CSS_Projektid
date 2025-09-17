@@ -6,8 +6,9 @@ body {
   line-height: 1.5;
   padding: 10px 20px;
 }
-.skip-link:focus {
+.skip-link:focus-visible {
   position: absolute;
+  z-index: 10;
 }
 header {
   background-color: aquamarine;
@@ -15,9 +16,10 @@ header {
   max-width: 98%;
   width: 100%;
   top: 0.1%;
+  z-index: 1000;
 }
 .image {
-  max-width: 100%;
+  width: 90%;
   height: auto;
 }
 h1 {
@@ -33,6 +35,8 @@ nav {
 nav a {
   margin: 10px;
   font-size: 20px;
+  text-decoration: none;
+  color: blue;
 }
 nav a:active {
   color: rgb(252, 1, 1);
@@ -45,16 +49,19 @@ nav a:active {
   background-color: rgb(172, 251, 175);
   padding: 10px 5px;
   margin-bottom: 10px;
+  scroll-margin-top: 120px;
 }
 #teooria {
   background-color: rgb(176, 172, 251);
   padding: 10px 5px;
   margin-bottom: 10px;
+  scroll-margin-top: 120px;
 }
 #kontakt {
   background-color: rgb(251, 172, 182);
   padding: 10px 5px;
   margin-bottom: 10px;
+  scroll-margin-top: 120px;
 }
 .VSo25 {
   display: flex;
@@ -68,7 +75,7 @@ nav a:active {
   header {
     width: 95%;
   }
-  .images {
+  .image {
     max-width: 500px;
     height: 250px;
   }
